@@ -6,13 +6,13 @@ self.addEventListener('activate', event => event.waitUntil(self.clients.claim())
 function eventTitle(id) {
   if (id.startsWith('rollout:')) return 'New build';
   if (id.startsWith('car:')) return 'Your update';
-  if (id.startsWith('odds:')) return 'Update odds';
-  if (id.includes(':breakeven:')) return 'Gas break-even';
-  if (id.includes(':plan_value:')) return 'Plan value';
+  if (id.startsWith('odds:')) return 'Update Odds';
+  if (id.includes(':breakeven:')) return 'Gas Break-Even';
+  if (id.includes(':plan_value:')) return 'Plan Value';
   if (id.startsWith('summary:')) return 'Monthly summary';
   return 'Update';
 }
-const TITLES = new Set(['New build', 'Your update', 'Update odds', 'Gas break-even', 'Plan value', 'Monthly summary', 'Update']);
+const TITLES = new Set(['New build', 'Your update', 'Update Odds', 'Gas Break-Even', 'Plan Value', 'Monthly summary', 'Update']);
 self.addEventListener('push', event => {
   let message = {};
   try { message = event.data ? event.data.json() : {}; } catch (_) {}

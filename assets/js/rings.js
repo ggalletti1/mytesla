@@ -3,9 +3,9 @@
    past 100% the ring keeps looping and its tip overlaps the start; above 90% fill the tip casts a soft shadow that fades forward along the ring band, and each ring has a small Apple-style icon at 12 o'clock. The viewBox is fixed (100x100), so it never stretches. */
 'use strict';
 const RINGS = [   // gradients: [start, end, rgb for the track]
-  ['#B8913F', '#F3DFA2', '217,180,100'],   // Update odds: Cybercab gold
-  ['#9EA2A8', '#DCDFE3', '192,195,199'],   // Gas break-even: Tesla Quicksilver
-  ['#C8102E', '#FF3B4A', '232,33,50'],     // Plan value: Tesla Ultra Red
+  ['#B8913F', '#F3DFA2', '217,180,100'],   // Update Odds: Cybercab gold
+  ['#9EA2A8', '#DCDFE3', '192,195,199'],   // Gas Break-Even: Tesla Quicksilver
+  ['#C8102E', '#FF3B4A', '232,33,50'],     // Plan Value: Tesla Ultra Red
 ];
 const NS = 'http://www.w3.org/2000/svg';
 const W = 10.6, GAP = 1.3, TOP = -Math.PI / 2;
@@ -17,9 +17,9 @@ function el(tag, attrs) { const e = document.createElementNS(NS, tag); for (cons
 // Apple-style glyphs: thin black monoline icons (24x24 grid, stroke 1.0, round caps), upright on each ring's start cap at 12 o'clock,
 // drawn after the arc so they stay on top when a ring is full or loops past 100%; an empty ring (Learning) shows its icon on the track.
 const GLYPHS = [
-  'M12 5.725v11.5M7 12.225l5 5 5-5M6 18.225h12',                       // Update odds: software update (download arrow whose tip touches the line below)
-  'M6 19.5V6A1.5 1.5 0 0 1 7.5 4.5h5A1.5 1.5 0 0 1 14 6V19.5M4.5 19.5h11M6 10h8M14 11.5h2a1 1 0 0 1 1 1v3.5a1.25 1.25 0 0 0 2.5 0V8.5l-2.5-3', // Gas break-even: gas pump
-  'M13.5 3 6 13.5h5.5L10.5 21 18 10.5h-5.5z',               // Plan value: lightning bolt
+  'M12 5.725v11.5M7 12.225l5 5 5-5M6 18.225h12',                       // Update Odds: software update (download arrow whose tip touches the line below)
+  'M6 19.5V6A1.5 1.5 0 0 1 7.5 4.5h5A1.5 1.5 0 0 1 14 6V19.5M4.5 19.5h11M6 10h8M14 11.5h2a1 1 0 0 1 1 1v3.5a1.25 1.25 0 0 0 2.5 0V8.5l-2.5-3', // Gas Break-Even: gas pump
+  'M13.5 3 6 13.5h5.5L10.5 21 18 10.5h-5.5z',               // Plan Value: lightning bolt
 ];
 function glyph(svg, i, r) {   // ~82% of the cap width
   const s = W * 0.82 / 24, [x, y] = pt(r, TOP);
@@ -85,9 +85,9 @@ function renderRings(d) {
   const fills = [u.fill || 0, g.fill || 0, c.fill || 0], svg = $('rings');
   const pct = v => v == null ? '—' : `${num(v, v < 10 ? 1 : 0)}%`;
   const rows = [
-    ['r', 'Update odds', u.state === 'up_to_date' ? 'Up to date' : u.state === 'learning' ? 'Learning' : pct(u.value)],
-    ['g', 'Gas break-even', g.target ? `${num(g.miles)}/${num(g.target)}<small>mi</small>` : '—'],
-    ['c', 'Plan value', c.value != null ? `${num(c.value, 2)}x` : '—'],
+    ['r', 'Update Odds', u.state === 'up_to_date' ? 'Up to date' : u.state === 'learning' ? 'Learning' : pct(u.value)],
+    ['g', 'Gas Break-Even', g.target ? `${num(g.miles)}/${num(g.target)}<small>mi</small>` : '—'],
+    ['c', 'Plan Value', c.value != null ? `${num(c.value, 2)}x` : '—'],
   ];
   $('legend').innerHTML = rows.map(([k, l, v]) => `<li class="lg-${k}"><span class="lg-l">${l}</span><span class="lg-v">${v}</span></li>`).join('');
   svg.setAttribute('aria-label', rows.map(r => `${r[1]} ${r[2].replace(/<[^>]+>/g, ' ')}`).join(', '));
