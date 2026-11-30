@@ -3,14 +3,14 @@
  "month": "2026-11",
  "rings": {
   "update": {
-   "fill": 0.2444,
-   "value": 24.4,
+   "fill": 0.2429,
+   "value": 24.3,
    "state": "rolling",
-   "share": 20.1
+   "share": 20.0
   },
   "breakeven": {
-   "fill": 1.4934,
-   "miles": 927,
+   "fill": 1.5243,
+   "miles": 947,
    "target": 621
   },
   "plan_value": {
@@ -65,7 +65,7 @@
   "next": {
    "build": "2026.44.1",
    "fsd": "14.3.13",
-   "share": 20.1
+   "share": 20.0
   }
  },
  "charging": {
@@ -77,13 +77,13 @@
  },
  "cost": {
   "month": "2026-11",
-  "miles": 927,
-  "miles_exact": 927.4,
+  "miles": 947,
+  "miles_exact": 946.6,
   "total": 115.0,
   "home_plan": 115.0,
   "sc_cost": 0,
   "other_cost": 0,
-  "gas_total": 171.7,
+  "gas_total": 175.25,
   "public_only": 111.36,
   "assumptions": {
    "gas_price": 5.369,
