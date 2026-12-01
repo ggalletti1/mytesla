@@ -1,21 +1,21 @@
 {
- "last_updated": "2026-11-30",
- "month": "2026-11",
+ "last_updated": "2026-12-01",
+ "month": "2026-12",
  "rings": {
   "update": {
-   "fill": 0.2413,
-   "value": 24.1,
+   "fill": 0.2398,
+   "value": 24.0,
    "state": "rolling",
-   "share": 19.9
+   "share": 19.8
   },
   "breakeven": {
-   "fill": 1.5688,
-   "miles": 976,
-   "target": 622
+   "fill": 0.0,
+   "miles": 0,
+   "target": 624
   },
   "plan_value": {
-   "fill": 1.1014,
-   "value": 1.1
+   "fill": 0.0,
+   "value": 0.0
   }
  },
  "software": {
@@ -60,43 +60,38 @@
     "current": false
    }
   ],
-  "mine_share": 44.7,
+  "mine_share": 44.6,
   "mine": true,
   "next": {
    "build": "2026.44.1",
    "fsd": "14.3.13",
-   "share": 19.9
+   "share": 19.8
   }
  },
  "charging": {
-  "month": "2026-11",
-  "total_kwh": 281.5,
-  "home_kwh": 281.5,
+  "month": "2026-12",
+  "total_kwh": 0,
+  "home_kwh": 0,
   "sc_kwh": 0,
   "other_kwh": 0
  },
  "cost": {
-  "month": "2026-11",
-  "miles": 976,
-  "miles_exact": 975.8,
+  "month": "2026-12",
+  "miles": 0,
+  "miles_exact": 0.0,
   "total": 115.0,
   "home_plan": 115.0,
   "sc_cost": 0,
   "other_cost": 0,
-  "gas_total": 180.52,
-  "public_only": 126.67,
+  "gas_total": 0.0,
+  "public_only": 0.0,
   "assumptions": {
-   "gas_price": 5.365,
+   "gas_price": 5.341,
    "public_rate": 0.45
   }
  },
  "expenses": {
-  "total": 172.86,
-  "by_category": [
-   {
-    "category": "insurance",
-    "total": 172.86
-   }
-  ]
+  "total": 0,
+  "by_category": []
  }
 }
