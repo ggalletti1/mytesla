@@ -1,12 +1,12 @@
 {
- "last_updated": "2026-12-06",
+ "last_updated": "2026-12-07",
  "month": "2026-12",
  "rings": {
   "update": {
-   "fill": 0.0539,
-   "value": 5.4,
+   "fill": 0.0584,
+   "value": 5.8,
    "state": "rolling",
-   "share": 9.1
+   "share": 9.7
   },
   "breakeven": {
    "fill": 0.2158,
@@ -60,12 +60,12 @@
     "current": false
    }
   ],
-  "mine_share": 43.7,
+  "mine_share": 43.6,
   "mine": true,
   "next": {
    "build": "2026.44.3.2",
    "fsd": "14.3.13",
-   "share": 9.1
+   "share": 9.7
   }
  },
  "charging": {
@@ -91,7 +91,12 @@
   }
  },
  "expenses": {
-  "total": 0,
-  "by_category": []
+  "total": 172.86,
+  "by_category": [
+   {
+    "category": "insurance",
+    "total": 172.86
+   }
+  ]
  }
 }
