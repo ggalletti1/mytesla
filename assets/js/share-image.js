@@ -1,12 +1,12 @@
 /* share-image: tap or click a card, or the rings, to copy a PNG (rings include the legend, composed off-screen). */
 'use strict';
 (function () {
-  const INTERACTIVE = 'a,button,input,select,textarea,label,summary,[role="button"],[role="menuitem"],[role="menuitemradio"],[role="link"]';
+  const INTERACTIVE = 'a,button,input,select,textarea,label,summary,[role="button"],[role="link"]';
   let toastEl, toastTimer, busy = false;
 
   function pageBg() {
     const c = getComputedStyle(document.body).backgroundColor;
-    return c && c !== 'rgba(0, 0, 0, 0)' && c !== 'transparent' ? c : (document.documentElement.dataset.theme === 'light' ? '#f5f5f7' : '#050506');
+    return c && c !== 'rgba(0, 0, 0, 0)' && c !== 'transparent' ? c : (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? '#f5f5f7' : '#050506');
   }
   function showToast(msg) {
     if (!toastEl) {

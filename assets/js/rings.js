@@ -40,7 +40,7 @@ function conic(i, a, b) {   // 0 deg = 3 o'clock, clockwise (same as SVG); rotat
 let UID = 0;
 function drawRings(svg, fills, t) {
   const u = svg.dataset.uid || (svg.dataset.uid = 'r' + (++UID));   // unique ids per svg
-  const light = document.documentElement.dataset.theme === 'light';
+  const light = !!(window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches);   // follows the system setting
   while (svg.firstChild) svg.removeChild(svg.firstChild);
   const defs = el('defs', {}); svg.appendChild(defs);
   // Apple-style tip shadow: a dark arc cast forward from the leading cap, fading smoothly along the ring, lightly blurred
@@ -96,5 +96,6 @@ function renderRings(d) {
   const step = ts => { if (t0 == null) t0 = ts; const p = Math.min(1, (ts - t0) / dur);
     drawRings(svg, fills, 1 - Math.pow(1 - p, 3)); if (p < 1) requestAnimationFrame(step); };
   reduce ? drawRings(svg, fills, 1) : requestAnimationFrame(step);
-  new MutationObserver(() => drawRings(svg, fills, 1)).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
+  const scheme = window.matchMedia && matchMedia('(prefers-color-scheme: light)');   // redraw live when the system switches light/dark
+  if (scheme) (scheme.addEventListener ? scheme.addEventListener('change', () => drawRings(svg, fills, 1)) : scheme.addListener(() => drawRings(svg, fills, 1)));
 }
