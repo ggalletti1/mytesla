@@ -1,12 +1,12 @@
 {
- "last_updated": "2026-12-07",
+ "last_updated": "2026-12-08",
  "month": "2026-12",
  "rings": {
   "update": {
-   "fill": 0.166,
-   "value": 16.6,
+   "fill": 0.3619,
+   "value": 36.2,
    "state": "rolling",
-   "share": 14.6
+   "share": 21.3
   },
   "breakeven": {
    "fill": 0.2772,
@@ -60,12 +60,12 @@
     "current": false
    }
   ],
-  "mine_share": 41.8,
+  "mine_share": 37.2,
   "mine": true,
   "next": {
    "build": "2026.44.3.2",
    "fsd": "14.3.13",
-   "share": 14.6
+   "share": 21.3
   }
  },
  "charging": {
