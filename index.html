@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Uq4uZVmZcPnqQbrBTfZSV2w1SwiRqTlLczZezCZNqYs='; style-src 'self' 'sha256-8Ckspb8qQpoeGbJRXw07rGKzP1SUQD2bWjGrOI23ToA='; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'sha256-8Ckspb8qQpoeGbJRXw07rGKzP1SUQD2bWjGrOI23ToA='; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <style>@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:450ms;animation-timing-function:ease}@keyframes mt-in{from{opacity:0}}body>*{animation:mt-in .5s ease .05s both}html,body{background:#050506}@media (prefers-color-scheme:light){html,body{background:#f5f5f7}}@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*),body>*{animation:none!important}}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
@@ -63,8 +63,5 @@
 <script src="assets/js/main.js?v=6742d1a948"></script>
 <script src="assets/js/html-to-image.min.js?v=bfb49f6965"></script>
 <script src="assets/js/share-image.js?v=ae55cac77f"></script>
-<script>/* Keep the existing push worker updated; no permission request or enrollment. */
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('/mytesla/sw.js', {scope:'/mytesla/', updateViaCache:'none'}).catch(function(){});
-</script>
 </body>
 </html>
