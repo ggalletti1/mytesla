@@ -1,6 +1,6 @@
 /* rings: three gradient rings in SVG (outer Cybercab gold = Update Odds (full + 'Up to date' when the car has the newest build; empty + 'Learning' until a verified inclusion sets the anchors), middle Quicksilver = Gas Break-Even, inner Ultra Red = Plan Value: public-only cost / this month's total, 1x = full).
    Smooth conic gradient per ring (canvas createConicGradient, fine-wedge fallback) masked to the arc; one lap = start colour -> end colour, start cap = start colour, leading cap = one full circle in the tip colour, a dimmer track that follows the theme;
-   past 100% the ring keeps looping and its tip overlaps the start; above 90% fill the tip casts a soft shadow that fades forward along the ring band, and each ring has a small Apple-style icon at 12 o'clock. The viewBox is fixed (100x100), so it never stretches. */
+   past 100% (Gas Break-Even, Plan Value; Update Odds is capped at 100%) the ring keeps looping and its tip overlaps the start; above 90% fill the tip casts a soft shadow that fades forward along the ring band, and each ring has a small Apple-style icon at 12 o'clock. The viewBox is fixed (100x100), so it never stretches. */
 'use strict';
 const RINGS = [   // gradients: [start, end, rgb for the track]
   ['#B8913F', '#F3DFA2', '217,180,100'],   // Update Odds: Cybercab gold

@@ -1,7 +1,7 @@
 {
   "name": "MyTesla",
   "short_name": "MyTesla",
-  "description": "Everything about my Tesla in three rings: Update Odds, Gas Break-Even and Plan Value. Updated daily.",
+  "description": "Everything about my Tesla in three rings.",
   "start_url": "/mytesla/",
   "display": "standalone",
   "background_color": "#050506",
