@@ -38,6 +38,7 @@ h1{font-size:clamp(20px,6.2vw,28px);white-space:nowrap;min-width:0;overflow:hidd
 .card,.rings-wrap{cursor:pointer}
 .share-toast{position:fixed;left:50%;bottom:max(28px,calc(16px + env(safe-area-inset-bottom)));transform:translateX(-50%) translateY(6px);background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:13px;font-weight:600;letter-spacing:-.01em;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0;pointer-events:none;z-index:20;transition:opacity .18s ease,transform .18s ease}
 .share-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+body > .share-shot{animation:none}   /* the page fade-in would otherwise be copied at opacity 0 */
 .share-shot{position:fixed;left:-10000px;top:0;pointer-events:none;background:var(--bg);color:var(--fg);box-sizing:border-box}
 .share-shot.share-card{padding:16px;display:inline-block}
 .share-shot.share-rings{display:flex;flex-direction:column;align-items:center;gap:20px;width:360px;padding:24px}

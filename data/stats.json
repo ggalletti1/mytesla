@@ -14,7 +14,7 @@
    "target": 640
   },
   "plan_value": {
-   "fill": 0.5019,
+   "fill": 0.5033,
    "value": 0.5
   }
  },
@@ -70,8 +70,8 @@
  },
  "charging": {
   "month": "2026-12",
-  "total_kwh": 128.3,
-  "home_kwh": 128.3,
+  "total_kwh": 128.6,
+  "home_kwh": 128.6,
   "sc_kwh": 0,
   "other_kwh": 0
  },
@@ -84,7 +84,7 @@
   "sc_cost": 0,
   "other_cost": 0,
   "gas_total": 90.65,
-  "public_only": 57.72,
+  "public_only": 57.88,
   "assumptions": {
    "gas_price": 5.213,
    "public_rate": 0.45
