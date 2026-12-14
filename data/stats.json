@@ -9,8 +9,8 @@
    "share": 0.2
   },
   "breakeven": {
-   "fill": 0.8355,
-   "miles": 535,
+   "fill": 0.8442,
+   "miles": 540,
    "target": 640
   },
   "plan_value": {
@@ -60,7 +60,7 @@
     "current": false
    }
   ],
-  "mine_share": 19.3,
+  "mine_share": 19.2,
   "mine": true,
   "next": {
    "build": "2026.44.25.6",
@@ -77,13 +77,13 @@
  },
  "cost": {
   "month": "2026-12",
-  "miles": 535,
-  "miles_exact": 534.7,
+  "miles": 540,
+  "miles_exact": 540.3,
   "total": 115.0,
   "home_plan": 115.0,
   "sc_cost": 0,
   "other_cost": 0,
-  "gas_total": 96.12,
+  "gas_total": 97.12,
   "public_only": 58.62,
   "assumptions": {
    "gas_price": 5.213,
