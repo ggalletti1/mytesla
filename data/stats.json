@@ -13,8 +13,8 @@
    "target": 647
   },
   "plan_value": {
-   "fill": 0.9262,
-   "value": 0.93
+   "fill": 0.5623,
+   "value": 0.56
   }
  },
  "software": {
@@ -91,7 +91,7 @@
   "sc_cost": 0,
   "other_cost": 0,
   "gas_total": 163.34,
-  "public_only": 106.52,
+  "public_only": 64.66,
   "assumptions": {
    "gas_price": 5.152,
    "public_rate": 0.45
