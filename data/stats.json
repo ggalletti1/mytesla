@@ -3,10 +3,10 @@
  "month": "2026-12",
  "rings": {
   "update": {
-   "fill": 0.201,
-   "value": 20.1,
+   "fill": 0.203,
+   "value": 20.3,
    "state": "rolling",
-   "share": 7.8
+   "share": 7.9
   },
   "breakeven": {
    "fill": 1.7252,
@@ -77,7 +77,7 @@
   "next": {
    "build": "2026.44.25.12",
    "fsd": "15.1.6",
-   "share": 7.8
+   "share": 7.9
   }
  },
  "charging": {
