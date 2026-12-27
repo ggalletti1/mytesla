@@ -6,7 +6,7 @@
    "fill": 0.0,
    "value": 0.0,
    "state": "rolling",
-   "share": 0.5
+   "share": 0.6
   },
   "breakeven": {
    "fill": 1.8396,
@@ -72,12 +72,12 @@
     "current": false
    }
   ],
-  "mine_share": 14.8,
+  "mine_share": 14.7,
   "mine": true,
   "next": {
    "build": "2026.44.25.15",
    "fsd": "15.2",
-   "share": 0.5
+   "share": 0.6
   }
  },
  "charging": {
