@@ -1,7 +1,7 @@
 {
   "name": "MyTesla",
   "short_name": "MyTesla",
-  "description": "Everything about my Tesla in three rings.",
+  "description": "Everything about my Tesla.",
   "start_url": "/mytesla/",
   "display": "standalone",
   "background_color": "#050506",
