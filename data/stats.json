@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-28",
+ "last_updated": "2026-12-29",
  "month": "2026-12",
  "rings": {
   "update": {
@@ -8,9 +8,9 @@
    "state": "up_to_date"
   },
   "breakeven": {
-   "fill": 1.9966,
+   "fill": 1.9935,
    "miles": 1286,
-   "target": 644
+   "target": 645
   },
   "plan_value": {
    "fill": 0.9495,
@@ -77,7 +77,7 @@
     "current": false
    }
   ],
-  "mine_share": 12.7,
+  "mine_share": 17.2,
   "mine": true,
   "next": null
  },
@@ -96,10 +96,10 @@
   "home_plan": 115.0,
   "sc_cost": 0,
   "other_cost": 0,
-  "gas_total": 229.49,
+  "gas_total": 229.36,
   "public_only": 109.2,
   "assumptions": {
-   "gas_price": 5.176,
+   "gas_price": 5.173,
    "public_rate": 0.45
   }
  },
