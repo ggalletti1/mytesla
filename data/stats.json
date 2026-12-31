@@ -20,13 +20,19 @@
  "software": {
   "current": "2026.44.25.16",
   "current_fsd": "15.2.1",
-  "status": "downloading",
+  "status": null,
   "history": [
+   {
+    "version": "2026.44.25.16",
+    "fsd": "15.2.1",
+    "date": "2026-12-31",
+    "current": true
+   },
    {
     "version": "2026.44.25.15",
     "fsd": "15.2",
     "date": "2026-12-27",
-    "current": true
+    "current": false
    },
    {
     "version": "2026.44.25.8",
